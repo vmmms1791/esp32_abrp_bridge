@@ -1,0 +1,7 @@
+Всего уникальных VW ID              18 135
+MAS (adaptation/coding parameters)  10 962
+IDE (identification/diagnostic)     6 417
+SFT (software functions)            467
+UNIT (units of measure)             243
+SER (service functions)             39
+FSS (fixed service settings)        7
